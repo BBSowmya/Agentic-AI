@@ -135,7 +135,7 @@ The application supports three content generation modes:
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/BBSowmya/Agentic-AI.git
 
 cd your-repository
 ```
